@@ -4,7 +4,7 @@
 
 I ask a lot of questions before I write any code.
 
-**[Portfolio, a detective film you scroll](https://gentianvoca.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/gentianvoca)** · **[Email](mailto:gentianvoca@gmail.com)** · **[CV](https://gentianvoca.vercel.app/cv.pdf)**
+**[Portfolio](https://gentianvoca.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/gentianvoca)** · **[Email](mailto:gentianvoca@gmail.com)** · **[CV](https://gentianvoca.vercel.app/cv.pdf)**
 
 ---
 
