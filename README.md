@@ -1,22 +1,18 @@
 # Gentian Voca
 
-**Full-stack developer** · Software Development & Digitalisation Assistant @ Petrol Company · Freelance web developer
+**Forward Deployed Engineer** at Harrimont · Computer Science & Engineering at UMIB (GPA 9.21/10) · Mitrovicë, Kosovo
 
-I turn the work people still do by hand into software they use every day. Internal systems for a national fuel retailer by day, websites for small businesses by night.
+I ask a lot of questions before I write any code.
 
-📍 Mitrovicë, Kosovo · 🎓 CSE @ UMIB (GPA 9.20/10) · 💼 Open to junior full-stack roles and internships for 2027 · Kosovo · EU · Remote
-
-**[🌐 Portfolio](https://gentianvoca.vercel.app)** · **[💼 LinkedIn](https://www.linkedin.com/in/gentianvoca)** · **[📧 Email](mailto:gentianvoca@gmail.com)** · **[📄 CV](https://gentianvoca.vercel.app/cv.pdf)**
+**[Portfolio, a detective film you scroll](https://gentianvoca.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/gentianvoca)** · **[Email](mailto:gentianvoca@gmail.com)** · **[CV](https://gentianvoca.vercel.app/cv.pdf)**
 
 ---
 
 ## About
 
-Third-year **Computer Science & Engineering** student at the **University of Mitrovica "Isa Boletini" (UMIB)**. GPA **9.20 / 10**.
+I work next to the people who have the problem, then build what they need. Third and final year at the **University of Mitrovica "Isa Boletini"**, working while I finish the degree.
 
-Full-time **Software Development & Digitalisation Assistant** at **Petrol Company**, a national fuel retailer in Kosovo, where I build internal software used daily by leadership, HQ teams and field managers across 30+ retail stations — replacing spreadsheets and chat-based coordination with structured systems running in production.
-
-On the side I build websites for clients (first paying client: **[kontinuum.biz](https://kontinuum.biz)**, a bilingual site for a painter in Germany) and I'm shipping **[LokalWeb](https://lokal-web-one.vercel.app)**, a website builder for Kosovar small businesses.
+In the last three months of 2026 my teams won two hackathons, took third in another and were one of the winning teams at UPSHIFT. The code is below.
 
 <p align="center">
   <img src="https://media.giphy.com/media/3oEdv3BH536bjaPwl2/giphy.gif" width="750">
@@ -24,68 +20,78 @@ On the side I build websites for clients (first paying client: **[kontinuum.biz]
 
 ---
 
-## 🛠 Tech Stack
+## Results
 
-**Languages** · `TypeScript` `JavaScript` `Python` `C#` `SQL`
+| Place | Competition | Project | When |
+| :-- | :-- | :-- | :-- |
+| 🥇 1st | BlockJump Open Innovation Challenges, Challenge 1 | [Diplomark](https://github.com/VocaDev/blockjump-oic-2026) | Dec 2026 |
+| 🥇 1st | European Defense Tech Hackathon Prishtina, Track 2 | [SAGE](https://github.com/VocaDev/sage) | Nov 2026 |
+| 🥉 3rd | AI Hackathon Kosovo, Genpact × Agilyti | [AI Team Leader](https://github.com/VocaDev/hi5-team-leader) | Oct 2026 |
+| 1 of 6 winners | UPSHIFT Mitrovica, UNICEF | [CampusCare](https://github.com/fh-umib/CampusCare) | Dec 2026 |
 
-**Frontend** · `Next.js 14` `React` `Tailwind CSS` `shadcn/ui` `HTML5` `CSS3`
-
-**Backend & Data** · `Supabase` `PostgreSQL` `Node.js` `REST APIs` `Pandas` `NumPy` `Scikit-learn`
-
-**Tools & Workflow** · `Git` `GitHub` `Vercel` `Render` `Netlify` `Vite` `npm` `Claude Code`
-
----
-
-## 🚀 Featured Work
-
-### [Kontinuum](https://kontinuum.biz) · Client, paid · 2026
-
-Rebuilt a painter's 2015 WordPress site end-to-end in two weeks for Atelier Kontinuum (Harald Wicht, Balzhausen, Germany): a bilingual DE/EN catalogue of 81 artworks with a zoomable viewer, a journal, a self-updating news page and an editing panel so the client updates it himself — no database, no paid services. Domain moved from the previous agency with zero downtime; SEO added. 224 → 0 accessibility violations.
-
-`HTML` `CSS` `JavaScript` `Python` `GitHub Actions` `Render`
-
-> "He did an excellent job! Short regarding time, focussing on my aim and reflecting my service to the visitors." — Harald Wicht
-
-### [LokalWeb](https://github.com/VocaDev/LokalWeb) · Multi-tenant SaaS, side project · 2025–26
-
-Website-as-a-Service for Kosovo's small businesses: a five-step wizard and two LLM calls produce a site on its own subdomain, with Supabase auth and per-tenant data. A working prototype, built solo. [Landing page](https://lokal-web-one.vercel.app)
-
-`Next.js 14` `TypeScript` `Tailwind` `shadcn/ui` `Supabase` `Vercel` `LLM API`
-
-### Internal Software Tools · Petrol Company · 2026–present
-
-Full-stack web apps used daily by leadership, HQ teams and field managers across 30+ retail stations. Business-process analysis paired with hands-on engineering, shipped end-to-end.
-
-`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Tailwind`
-
-### [Islam Companion](https://islam-companion-app.vercel.app) · Full-stack web app · 2024
-
-Daily prayer and dhikr tracking with step-by-step wudu and prayer guides for beginners. React front end on Vercel, Node.js back end on Render.
-
-`React` `Node.js` `Vercel` `Render`
-
-### Smaller things
-
-- **[Hapi](https://github.com/VocaDev/Hapi)** · 2026 — "One life event, the whole state responds": a proactive-government layer beside eKosova, prototyped with a team of five at JunctionX ITP Prizren.
-- **[VocaFolders](https://github.com/VocaDev/VocaFolders_Browser_Extension)** · 2024 — Browser extension for filing pages into folders. Local-first, no accounts. Open source, used daily.
-- **FinMatch** · 2025 — Startup-to-investor matching prototype, team of five, DigiCamp & Digital Skills Festival hackathon, Prizren. Top 5, MVP award. QA, prototyping, team organisation.
-- **[Enit's Barber Shop](https://github.com/VocaDev/Enit-s-Barber-Shop)** · 2025 — Booking-site concept for a Mitrovica barbershop with Google Sheets as the back end. A concept, not in commercial use.
-- **[Data notebooks](https://github.com/VocaDev/data-science-notebooks)** · 2025 — Cleaning, EDA and PostgreSQL integration on a Kaggle video-game sales dataset, from my data-science internship.
+The university gave me a [certificate of recognition](https://umib.net/mirenjohje-per-studentet-qe-kane-perfaqesuar-uibm-ne-gara-brenda-dhe-jashte-vendit/) for results in student competitions in December 2026.
 
 ---
 
-## 📜 Certifications
+## Work
 
-| Certification                                             | Issuer                             | Year |
-| --------------------------------------------------------- | ---------------------------------- | ---- |
-| Cambridge Advanced English C1 (Excellent)                 | The Cambridge School, Mitrovicë    | 2023 |
-| International Cybersecurity Defense Challenge (Blue Team) | RIT Kosovo × Iowa State University | 2026 |
-| Python for Data Science                                   | TecTigon Academy                   | 2026 |
-| 🏆 DigiCamp & Digital Skills Festival Hackathon — MVP Award (top 5) | ITP Prizren              | 2025 |
-| Web Design Basics: HTML, CSS, JavaScript                  | JCoders Academy                    | 2024 |
+### [SAGE](https://github.com/VocaDev/sage)
+
+AI agents that read a night of security logs and hand over one explained incident: 24,652 lines in, one incident out, offline on a single laptop. Team of five, 43 hours. I led the team, built the agents and designed the operator's screen. [Case study](https://gentianvoca.vercel.app/work/sage)
+
+`Python` `Ollama` `gpt-oss 20B`
+
+### [Diplomark](https://github.com/VocaDev/blockjump-oic-2026)
+
+An employer checks a diploma with one scan. The file's fingerprint sits on a blockchain test network, and no personal data does. Team of four. The idea was mine; I worked on the registry integration, the back end and testing. [Live](https://diplomark.onrender.com) · [Case study](https://gentianvoca.vercel.app/work/diplomark)
+
+`Next.js` `TypeScript` `PostgreSQL` `Etherlink`
+
+### [AI Team Leader](https://github.com/VocaDev/hi5-team-leader)
+
+Describe a job in plain words and get a checked staff plan in 16 seconds, sent to each worker on Telegram. Team of five. I was captain and wrote most of the code. [Case study](https://gentianvoca.vercel.app/work/team-leader)
+
+`Python` `FastAPI` `Claude` `Telegram`
+
+### [CampusCare](https://campuscare-platform.vercel.app)
+
+One place for a faculty's notices and answers, with a 3D campus. Team of five, and the base app was a teammate's. I made the 3D campus, and did the planning and testing. [Case study](https://gentianvoca.vercel.app/work/campuscare)
+
+`three.js` `Blender`
+
+### [Kontinuum](https://kontinuum.biz)
+
+A painter's 2015 WordPress site, rebuilt in two weeks for a client in Germany. The gallery page went from 41 MB to 1.5 MB and accessibility violations from 224 to 0. He updates it himself. [Case study](https://gentianvoca.vercel.app/work/kontinuum)
+
+`HTML` `CSS` `JavaScript` `Python`
+
+> "He did an excellent job! Short regarding time, focussing on my aim and reflecting my service to the visitors." Harald Wicht, client
+
+### Smaller projects
+
+- **[Karriera](https://github.com/VocaDev/karriera)** (2026): a phone app that gets students ready for work, with CV review, Kosovo job listings and a spoken practice interview. Team of two. [Case study](https://gentianvoca.vercel.app/work/karriera)
+- **[Kontix](https://kontix.onrender.com)** (2026): accounting software where AI reads the invoice and only a person can post it. Course project, I lead the team of six. [Case study](https://gentianvoca.vercel.app/work/kontix)
+- **[LokalWeb](https://github.com/VocaDev/LokalWeb)** (2025–26): five questions in Albanian become a website with booking. Working prototype, built solo.
+- **[Hapi](https://github.com/VocaDev/Hapi)** (2026): "One life event, the whole state responds", a layer beside eKosova. Team of five at JunctionX ITP Prizren.
+- **[Islam Companion](https://islam-companion-app.vercel.app)** (2024): prayer and dhikr tracking with step-by-step guides.
+- **[VocaFolders](https://github.com/VocaDev/VocaFolders_Browser_Extension)** (2024): a browser extension for filing pages into folders. I use it every day.
+- **[Enit's Barber Shop](https://github.com/VocaDev/Enit-s-Barber-Shop)** (2025): a booking-site concept for a Mitrovica barbershop.
+- **[Data notebooks](https://github.com/VocaDev/data-science-notebooks)** (2025): cleaning, EDA and PostgreSQL, from my data-science internship.
 
 ---
 
-## 🌍 Languages
+## Stack
 
-🇦🇱 **Shqip** (native) · 🇬🇧 **English** (Cambridge C1, Excellent)
+**Languages** · `TypeScript` `JavaScript` `Python` `SQL` `C#`
+
+**Web and mobile** · `React` `Next.js` `Node.js` `React Native` `Expo` `Tailwind CSS` `FastAPI`
+
+**Data and AI** · `PostgreSQL` `Supabase` `Pandas` `NumPy` `Scikit-learn` `Claude API` `Ollama`
+
+**3D** · `three.js` `Blender`
+
+**Shipping** · `Git` `GitHub` `Vercel` `Render` `Vite` `Claude Code`
+
+---
+
+🇦🇱 Shqip (native) · 🇬🇧 English (Cambridge C1, Excellent) · [All certificates](https://gentianvoca.vercel.app/background)
